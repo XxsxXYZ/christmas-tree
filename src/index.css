@@ -1,0 +1,64 @@
+:root {
+  font-family: 'Avenir Next', 'Segoe UI', 'Helvetica Neue', 'PingFang SC',
+    'Hiragino Sans GB', 'Microsoft YaHei', sans-serif;
+  color: #fff6e5;
+  background: #03040c;
+  color-scheme: dark;
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  width: 100%;
+  height: 100%;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  background: #03040c;
+}
+
+body {
+  min-width: 320px;
+  min-height: 100vh;
+  min-height: 100dvh;
+  overflow: hidden;
+  overscroll-behavior: none;
+  background:
+    radial-gradient(120% 85% at 50% 100%, #17102b 0%, #070913 48%, #02030a 100%);
+  -webkit-tap-highlight-color: transparent;
+}
+
+button {
+  font: inherit;
+  color: inherit;
+  border: 0;
+  padding: 0;
+  background: none;
+  cursor: pointer;
+}
+
+button:focus-visible {
+  outline: 2px solid #ffe2a4;
+  outline-offset: 3px;
+}
+
+img,
+video,
+canvas {
+  -webkit-user-drag: none;
+}
+
+::selection {
+  background: rgba(255, 209, 102, 0.3);
+  color: #fff8ea;
+}
